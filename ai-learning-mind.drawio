@@ -238,6 +238,9 @@
             <mxGeometry height="550" width="380" x="-1520" y="590.54" as="geometry" />
           </mxCell>
         </UserObject>
+        <mxCell id="FRP3TAzjWGg5Ri3XmJf_-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#82b366;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="Context Manager" vertex="1">
+          <mxGeometry height="30" width="190" x="-1300" y="560.54" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
