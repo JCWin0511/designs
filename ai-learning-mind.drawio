@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="3">
+<mxfile host="app.diagrams.net" pages="4">
   <diagram name="Foundation" id="rF4eR-DeNiKehNDjGaAp">
     <mxGraphModel dx="2632" dy="640" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -195,7 +195,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="DvoYom6V32woOogUNc02" name="ORCA">
-    <mxGraphModel dx="1213" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -206,8 +206,16 @@
           <mxGeometry height="540" width="590" x="290" y="800" as="geometry" />
         </mxCell>
         <mxCell id="zUeq1ev7POe-qAjAFnpW-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;" value="&lt;p&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;LLM-driven Scheduling + Deterministic Task Management + Event-driven Communication&lt;/b&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;即：&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;LLM 决定任务如何拆解、分发和返工。&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Runtime 确定性地管理任务状态及执行生命周期。&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Mailbox 负责异步通信和唤醒。&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;外部 Agent Runtime 负责实际推理和执行。&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;这与你之前提出的自主任务拆解、自主检查、失败修复、超时止损、状态机跟踪、遇到卡点等待人工介入的要求，在架构上高度相关。&lt;/p&gt;" vertex="1">
-          <mxGeometry height="240" width="520" x="1010" y="690" as="geometry" />
+          <mxGeometry height="240" width="520" x="630" y="60" as="geometry" />
         </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="LV_z0BAZZmnqrNFpkMRn" name="CODEX">
+    <mxGraphModel dx="1213" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
       </root>
     </mxGraphModel>
   </diagram>
